@@ -17,6 +17,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Disabled Account Recovery Guide](docs/disabled-account-recovery-guide.md) — Common suspension reasons, appeal workflow, reusable appeal template, official appeal links, and scam warnings.
 - [Strong Password Creation Guide](docs/strong-password-guide.md) — Password length/uniqueness rules, random vs. passphrase methods, weak patterns to avoid, and password manager best practices.
 - [Personal Information Security Guide](docs/personal-info-security-guide.md) — Protecting IDs, financial data, devices, online footprint, and everyday privacy habits.
+- [Incident Reporting Guide](docs/report-hacking-incident-guide.md) — Evidence collection, who to contact in order, regional cybercrime portals, and a reusable incident report template.
 
 ## Status
 
