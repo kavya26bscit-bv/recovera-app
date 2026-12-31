@@ -22,6 +22,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Recovery Without Old Phone Guide](docs/no-old-phone-recovery-guide.md) — Alternate sign-in options, step-by-step device replacement, lockout recovery paths, and prevention checklist.
 - [Digital Account & Legal Rights Guide](docs/digital-rights-guide.md) — Overview of data privacy, breach notification, fraud dispute rights, regional frameworks, and practical escalation steps.
 - [Master Account Recovery Checklist](docs/account-recovery-checklist.md) — Printable one-page checklist covering triage, email/device lockdown, recovery, post-access audits, and reporting.
+- [Missing Security Steps Audit](docs/missing-security-steps-audit.md) — Prioritized gap analysis and risk-scoring self-audit to uncover overlooked account security weaknesses.
 
 ## Status
 
