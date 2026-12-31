@@ -11,6 +11,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Social Media Account Protection Guide](docs/social-media-security-guide.md) — Login/2FA hardening, session/admin audits, privacy settings, takeover scams, and warning signs.
 - [Recovery Email Update Guide](docs/update-recovery-email-guide.md) — Safe steps to choose, verify, and update your recovery email across major platforms without getting locked out.
 - [Backup Phone Number Setup Guide](docs/backup-phone-guide.md) — Adding and verifying a recovery phone number, platform settings paths, SIM-swap defense, and switching numbers safely.
+- [Two-Factor Authentication (2FA) Guide](docs/two-factor-auth-guide.md) — Ranking of 2FA methods, authenticator app setup, platform settings paths, backup codes, and lost-device recovery.
 
 ## Status
 
