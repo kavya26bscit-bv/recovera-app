@@ -5,6 +5,7 @@ Digital account recovery guide and upcoming web application for helping users re
 ## Documentation
 
 - [Hacked Digital Account Recovery Guide](docs/account-recovery-guide.md) — Step-by-step emergency triage, email/device lockdown, official recovery entry points, post-incident checklist, and scam warnings.
+- [Forgotten Password Reset Guide](docs/password-reset-guide.md) — Safe password reset workflow, official reset URLs, troubleshooting missing codes or lockouts, and strong password tips.
 
 ## Status
 
