@@ -27,6 +27,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Third-Party App Access Guide](docs/third-party-app-access-guide.md) — Auditing OAuth grants, connected apps, app passwords, API/SSH tokens, and browser extensions.
 - [Email Forwarding & Security Settings Guide](docs/email-forwarding-settings-guide.md) — Provider-by-provider audit of forwarding rules, stealth filters, send-as aliases, delegates, and POP/IMAP settings.
 - [Revoke Unknown Active Sessions Guide](docs/revoke-active-sessions-guide.md) — Platform paths to inspect signed-in devices, kick out stolen/old sessions, and handle recurring logins.
+- [Backup Codes Security Guide](docs/backup-codes-security-guide.md) — Safe offline/encrypted storage, places to avoid, rotation habits, and a printable tracking card.
 
 ## Status
 
