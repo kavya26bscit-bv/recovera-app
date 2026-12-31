@@ -1,0 +1,17 @@
+# Unrelated template folder kept locally
+greatest/
+
+# Dependencies & build output (web app)
+node_modules/
+dist/
+build/
+
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
