@@ -15,6 +15,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Suspicious Login Activities Guide](docs/suspicious-login-guide.md) — Identifying intrusion red flags vs. false positives, checking sign-in history across platforms, and responding safely.
 - [Fake Recovery Websites Guide](docs/fake-recovery-websites-guide.md) — Spotting phishing/scam recovery sites, verifying genuine URLs, official domains table, and exposure response steps.
 - [Disabled Account Recovery Guide](docs/disabled-account-recovery-guide.md) — Common suspension reasons, appeal workflow, reusable appeal template, official appeal links, and scam warnings.
+- [Strong Password Creation Guide](docs/strong-password-guide.md) — Password length/uniqueness rules, random vs. passphrase methods, weak patterns to avoid, and password manager best practices.
 
 ## Status
 
