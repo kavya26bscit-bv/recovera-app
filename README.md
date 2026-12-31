@@ -28,7 +28,8 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Email Forwarding & Security Settings Guide](docs/email-forwarding-settings-guide.md) — Provider-by-provider audit of forwarding rules, stealth filters, send-as aliases, delegates, and POP/IMAP settings.
 - [Revoke Unknown Active Sessions Guide](docs/revoke-active-sessions-guide.md) — Platform paths to inspect signed-in devices, kick out stolen/old sessions, and handle recurring logins.
 - [Backup Codes Security Guide](docs/backup-codes-security-guide.md) — Safe offline/encrypted storage, places to avoid, rotation habits, and a printable tracking card.
+- [Reused Password Cleanup Guide](docs/reused-password-cleanup-guide.md) — Finding reused/breached passwords safely, prioritized replacement order, and keeping your reused count at zero.
 
 ## Status
 
-Building incrementally across 25 prompts and 40 commits. The web app scaffold will be added in an upcoming step.
+All 25 Recovera recovery & security guides are published (40 commits across 25 prompts). The web app scaffold can be added next.
