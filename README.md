@@ -13,6 +13,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Backup Phone Number Setup Guide](docs/backup-phone-guide.md) — Adding and verifying a recovery phone number, platform settings paths, SIM-swap defense, and switching numbers safely.
 - [Two-Factor Authentication (2FA) Guide](docs/two-factor-auth-guide.md) — Ranking of 2FA methods, authenticator app setup, platform settings paths, backup codes, and lost-device recovery.
 - [Suspicious Login Activities Guide](docs/suspicious-login-guide.md) — Identifying intrusion red flags vs. false positives, checking sign-in history across platforms, and responding safely.
+- [Fake Recovery Websites Guide](docs/fake-recovery-websites-guide.md) — Spotting phishing/scam recovery sites, verifying genuine URLs, official domains table, and exposure response steps.
 
 ## Status
 
