@@ -21,6 +21,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Contacting Digital Account Support Guide](docs/contact-support-guide.md) — Official support entry points, ticket prep checklist, reusable message template, and fake-support scam warnings.
 - [Recovery Without Old Phone Guide](docs/no-old-phone-recovery-guide.md) — Alternate sign-in options, step-by-step device replacement, lockout recovery paths, and prevention checklist.
 - [Digital Account & Legal Rights Guide](docs/digital-rights-guide.md) — Overview of data privacy, breach notification, fraud dispute rights, regional frameworks, and practical escalation steps.
+- [Master Account Recovery Checklist](docs/account-recovery-checklist.md) — Printable one-page checklist covering triage, email/device lockdown, recovery, post-access audits, and reporting.
 
 ## Status
 
