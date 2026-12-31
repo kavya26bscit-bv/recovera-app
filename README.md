@@ -25,6 +25,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Missing Security Steps Audit](docs/missing-security-steps-audit.md) — Prioritized gap analysis and risk-scoring self-audit to uncover overlooked account security weaknesses.
 - [Prioritized Account Recovery Plan](docs/prioritized-recovery-plan.md) — Time-phased P0–P4 recovery roadmap and progress-tracking template for multi-account incidents.
 - [Third-Party App Access Guide](docs/third-party-app-access-guide.md) — Auditing OAuth grants, connected apps, app passwords, API/SSH tokens, and browser extensions.
+- [Email Forwarding & Security Settings Guide](docs/email-forwarding-settings-guide.md) — Provider-by-provider audit of forwarding rules, stealth filters, send-as aliases, delegates, and POP/IMAP settings.
 
 ## Status
 
