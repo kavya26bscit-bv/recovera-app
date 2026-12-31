@@ -10,6 +10,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Deleted Account Recovery Guide](docs/deleted-account-recovery-guide.md) — Deactivation vs. permanent deletion, immediate restoration steps, platform recovery paths, and next steps if data is purged.
 - [Social Media Account Protection Guide](docs/social-media-security-guide.md) — Login/2FA hardening, session/admin audits, privacy settings, takeover scams, and warning signs.
 - [Recovery Email Update Guide](docs/update-recovery-email-guide.md) — Safe steps to choose, verify, and update your recovery email across major platforms without getting locked out.
+- [Backup Phone Number Setup Guide](docs/backup-phone-guide.md) — Adding and verifying a recovery phone number, platform settings paths, SIM-swap defense, and switching numbers safely.
 
 ## Status
 
