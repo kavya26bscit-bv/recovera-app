@@ -19,6 +19,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Personal Information Security Guide](docs/personal-info-security-guide.md) — Protecting IDs, financial data, devices, online footprint, and everyday privacy habits.
 - [Incident Reporting Guide](docs/report-hacking-incident-guide.md) — Evidence collection, who to contact in order, regional cybercrime portals, and a reusable incident report template.
 - [Contacting Digital Account Support Guide](docs/contact-support-guide.md) — Official support entry points, ticket prep checklist, reusable message template, and fake-support scam warnings.
+- [Recovery Without Old Phone Guide](docs/no-old-phone-recovery-guide.md) — Alternate sign-in options, step-by-step device replacement, lockout recovery paths, and prevention checklist.
 
 ## Status
 
