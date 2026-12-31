@@ -14,6 +14,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Two-Factor Authentication (2FA) Guide](docs/two-factor-auth-guide.md) — Ranking of 2FA methods, authenticator app setup, platform settings paths, backup codes, and lost-device recovery.
 - [Suspicious Login Activities Guide](docs/suspicious-login-guide.md) — Identifying intrusion red flags vs. false positives, checking sign-in history across platforms, and responding safely.
 - [Fake Recovery Websites Guide](docs/fake-recovery-websites-guide.md) — Spotting phishing/scam recovery sites, verifying genuine URLs, official domains table, and exposure response steps.
+- [Disabled Account Recovery Guide](docs/disabled-account-recovery-guide.md) — Common suspension reasons, appeal workflow, reusable appeal template, official appeal links, and scam warnings.
 
 ## Status
 
