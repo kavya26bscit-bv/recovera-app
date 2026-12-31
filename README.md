@@ -8,6 +8,7 @@ Digital account recovery guide and upcoming web application for helping users re
 - [Forgotten Password Reset Guide](docs/password-reset-guide.md) — Safe password reset workflow, official reset URLs, troubleshooting missing codes or lockouts, and strong password tips.
 - [Email Account Security Guide](docs/email-security-guide.md) — Hardening checklist for passwords, 2FA/passkeys, hidden forwarding/filter/OAuth audits, active sessions, and ongoing inbox safety.
 - [Deleted Account Recovery Guide](docs/deleted-account-recovery-guide.md) — Deactivation vs. permanent deletion, immediate restoration steps, platform recovery paths, and next steps if data is purged.
+- [Social Media Account Protection Guide](docs/social-media-security-guide.md) — Login/2FA hardening, session/admin audits, privacy settings, takeover scams, and warning signs.
 
 ## Status
 
